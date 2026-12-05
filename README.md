@@ -12,6 +12,14 @@
 
 ---
 
+## 🌐 Live Demo
+
+| Layer | URL |
+|-------|-----|
+| SmartERP | [https://smarterp-one.vercel.app](https://smarterp-one.vercel.app) |
+
+---
+
 ## ✨ Features
 
 - 🔑 **Authentication flow** — Register, login, and logout with JWT cookie-based sessions
